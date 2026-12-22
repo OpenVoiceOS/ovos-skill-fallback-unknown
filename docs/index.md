@@ -3,7 +3,7 @@
 covers: the matching rule, the dialog files, the languages and the limits
 source: ovos_skill_fallback_unknown/__init__.py, ovos_skill_fallback_unknown/locale/
 generated: no
-verify: (s=ovos_skill_fallback_unknown; for n in $(grep -o '^| `[a-z_]*`' docs/index.md | cut -d'`' -f2); do test -f $s/locale/en-US/$n.dialog || exit 1; done; for l in $(sed -n 's/^The leader languages with files are \(.*\)\.$/\1/p' docs/index.md | tr -d ',' | sed 's/ and / /'); do test -d $s/locale/$l || exit 1; done; for l in $(sed -n 's/^\(.*\) have no files\.$/\1/p' docs/index.md | tr -d ',' | sed 's/ and / /'); do test ! -d $s/locale/$l || exit 1; done; grep -q '^The leader languages with files are' docs/index.md && ! grep -qi '^warum ist' $s/locale/de-DE/why_is.voc)
+verify: python docs/check_examples.py
 see: ../README.md
 -->
 

@@ -3,7 +3,7 @@
 covers: what the skill does, install, example sentences and the priority override
 source: ovos_skill_fallback_unknown/__init__.py, ovos_skill_fallback_unknown/locale/en-US/
 generated: no
-verify: python3 -c 'import re,pathlib as P; d=P.Path("ovos_skill_fallback_unknown/locale/en-US"); v={n:(d/(n+".voc")).read_text().split("\n") for n in ("question","who_is","why_is")}; t=P.Path("README.md").read_text(); r=re.findall(r"^\| \"(.+)\" \| `(\w+)` \| (.+) \|$",t,re.M); assert r and all(max([(len(x),n) for n in v for x in v[n] if x and x in s] or [(0,"unknown")])[1]==g and a in (d/(g+".dialog")).read_text().split("\n") for s,g,a in r); c=re.search(r"priority=(\d+)",P.Path("ovos_skill_fallback_unknown/__init__.py").read_text())[1]; assert "priority "+c+"." in t'
+verify: python docs/check_examples.py
 see: docs/index.md
 -->
 
@@ -15,7 +15,9 @@ This [OpenVoiceOS](https://github.com/OpenVoiceOS) skill answers when no other p
 uv pip install --prerelease=allow ovos-skill-fallback-unknown
 ```
 
-Restart OpenVoiceOS after the install. The skill needs no network and no API key.
+Run the command in the Python environment that runs OpenVoiceOS, then restart OpenVoiceOS. The skill needs no network and no API key.
+
+These pages describe the pre-release. The stable release on PyPI is older and needs `ovos-workshop` below 8.
 
 ## What to say
 

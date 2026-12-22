@@ -11,6 +11,7 @@ The fallback skill that answers when nothing else handles a sentence.
 | `test/unittests/`, `test/test_locale_templates.py` | unit tests |
 | `test/end2end/` | golden and negative utterances, run with ovoscope |
 | `docs/index.md` | matching rule, languages, limits |
+| `docs/check_examples.py` | runs the examples of the pages |
 | `setup.py`, `requirements.txt` | packaging and the `opm.skill` entry point |
 
 ## Setup and tests
@@ -26,4 +27,4 @@ uv pip install --python .venv/bin/python --prerelease=allow -e '.[test]'
 
 - Open pull requests against `dev`, with conventional commit titles.
 - The release workflow writes `ovos_skill_fallback_unknown/version.py`. Do not edit it.
-- Each agent hint in `README.md` and `docs/index.md` holds a `verify` command that compares the page with the code and the word lists. Run it after a change to either.
+- `python docs/check_examples.py` runs the examples of `README.md` and `docs/index.md`. Run it after a change to the pages, the code or the word lists.
