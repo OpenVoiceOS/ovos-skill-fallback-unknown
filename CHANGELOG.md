@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.3.2a2](https://github.com/OpenVoiceOS/ovos-skill-fallback-unknown/tree/0.3.2a2) (2026-12-22)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-fallback-unknown/compare/0.3.2a1...0.3.2a2)
+
+**Merged pull requests:**
+
+- feat: Norwegian Bokmål \(nb-NO\), machine translated [\#80](https://github.com/OpenVoiceOS/ovos-skill-fallback-unknown/pull/80) ([andlo](https://github.com/andlo))
+
 ## [0.3.2a1](https://github.com/OpenVoiceOS/ovos-skill-fallback-unknown/tree/0.3.2a1) (2026-10-12)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-fallback-unknown/compare/0.3.1a4...0.3.2a1)
