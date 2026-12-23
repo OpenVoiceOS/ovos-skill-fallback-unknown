@@ -34,13 +34,15 @@ UNKNOWN = "unknown"
 UNKNOWN_UTTERANCE = "blleerghh foo bar"
 
 # (lang, utterance) -> (wrong dialog, reason), for a measured defect that a
-# fix has not reached yet. A row listed here is an xfail only when it gets
-# that wrong dialog. Any other miss fails, and a pass is a normal pass.
+# fix has not reached yet. The reason names the issue that plans the fix. A row
+# listed here is an xfail only when it gets that wrong dialog. Any other miss
+# fails, and a pass is a normal pass.
 #
 # eu-ES question.voc holds the bare word "zer", which also matches "zer" in
 # an indirect question inside a command. A command for another skill then
 # gets the question dialog instead of unknown.
-_BARE_ZER = "eu-ES question.voc holds the bare word 'zer', which also matches 'zer' in an indirect question"
+_BARE_ZER = ("OpenVoiceOS/ovos-skill-fallback-unknown#84: eu-ES question.voc holds the bare "
+             "word 'zer', which also matches 'zer' in an indirect question")
 KNOWN_BUGS = {
     ("eu-ES", "erakutsi zer dagoen gaurko egutegian"): ("question", _BARE_ZER),
 }
