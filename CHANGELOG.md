@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.3.2a3](https://github.com/OpenVoiceOS/ovos-skill-fallback-unknown/tree/0.3.2a3) (2026-12-23)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-fallback-unknown/compare/0.3.2a2...0.3.2a3)
+
+**Merged pull requests:**
+
+- test: the eu-ES known bug names its issue [\#85](https://github.com/OpenVoiceOS/ovos-skill-fallback-unknown/pull/85) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+- ci: publish the alpha when a fork pull request is merged [\#82](https://github.com/OpenVoiceOS/ovos-skill-fallback-unknown/pull/82) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.3.2a2](https://github.com/OpenVoiceOS/ovos-skill-fallback-unknown/tree/0.3.2a2) (2026-12-22)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-fallback-unknown/compare/0.3.2a1...0.3.2a2)
