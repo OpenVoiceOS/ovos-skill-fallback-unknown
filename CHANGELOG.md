@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.3.2a4](https://github.com/OpenVoiceOS/ovos-skill-fallback-unknown/tree/0.3.2a4) (2026-12-25)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-fallback-unknown/compare/0.3.2a3...0.3.2a4)
+
+**Merged pull requests:**
+
+- docs: README, docs index, navigation and agent hints [\#83](https://github.com/OpenVoiceOS/ovos-skill-fallback-unknown/pull/83) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.3.2a3](https://github.com/OpenVoiceOS/ovos-skill-fallback-unknown/tree/0.3.2a3) (2026-12-23)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-fallback-unknown/compare/0.3.2a2...0.3.2a3)
